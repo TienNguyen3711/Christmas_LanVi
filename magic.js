@@ -512,7 +512,7 @@
         scene.add(loveMesh);
 
         // Message after 5 images done
-        msgMesh = makeTextMesh("FOR LANVI", 70, "#FFFFFF", "#FFD700");
+        msgMesh = makeTextMesh("FOR LAN VI", 70, "#FFFFFF", "#FFD700");
         msgMesh.position.set(0, -42, 0);
         msgMesh.visible = false;
         scene.add(msgMesh);

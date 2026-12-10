@@ -192,7 +192,7 @@ window.addEventListener('load', ()=>{
   setTimeout(()=>{
     // reveal bottom-left description (keep right image visible)
     // replaceRightMedia(); // intentionally disabled so hero image remains shown
-    revealDescriptiveText(`Lanvi - Một năm với thật nhiều điều đáng nhớ.
+    revealDescriptiveText(`Lan Vi - Một năm với thật nhiều điều đáng nhớ.
   Merry Christmas, Vi. Mình mong Giáng Sinh này sẽ ôm lấy Vi bằng thật nhiều bình yên và ấm áp, để Vi luôn cười thật tươi bên những người thương Vi nhất.
   Và mình có một món quà nhỏ, dành riêng cho Vi 🎁`, 200);
   }, 3200);
